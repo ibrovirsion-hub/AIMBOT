@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "optimalaim",
+  "version": "1.0.0",
+  "name": "Optimal Aim (1.16.5 port)",
+  "authors": ["Sootysplash"],
+  "license": "Apache-2.0",
+  "environment": "client",
+  "entrypoints": { "client": ["me.sootysplash.optaim.Client"] },
+  "depends": { "minecraft": "1.16.5", "fabric": "*" }
+}
